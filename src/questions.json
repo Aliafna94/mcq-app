@@ -1,0 +1,1772 @@
+[
+  {
+    "q": "A set with no element is called:",
+    "options": [
+      "Singleton",
+      "Universal",
+      "Null set",
+      "Finite set"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The value of sin\u00b2\u03b8 + cos\u00b2\u03b8 is always:",
+    "options": [
+      "1",
+      "\u221e",
+      "0",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "The logarithm of 1 to any base is:",
+    "options": [
+      "1",
+      "0",
+      "\u221e",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A polynomial of degree 2 is called:",
+    "options": [
+      "Linear",
+      "Quadratic",
+      "Cubic",
+      "Constant"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The slope of a horizontal line is:",
+    "options": [
+      "1",
+      "\u03b8",
+      "0",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The inverse trigonometric function of sin(x) is:",
+    "options": [
+      "arcsin(x)",
+      "arccos(x)",
+      "arctan(x)",
+      "arccot(x)"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "A matrix with equal number of rows and columns is called:",
+    "options": [
+      "Rectangular",
+      "Square",
+      "Universal",
+      "Null"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The additive identity in real numbers is:",
+    "options": [
+      "1",
+      "\u22121",
+      "0",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A set with no element is called:",
+    "options": [
+      "Singleton",
+      "Universal",
+      "Null set",
+      "Finite set"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The derivative of a constant is:",
+    "options": [
+      "1",
+      "0",
+      "\u03b8",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A line which intersects a circle at two points is called:",
+    "options": [
+      "Tangent",
+      "Secant",
+      "Chord",
+      "Diameter"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The fundamental principle of counting is used in:",
+    "options": [
+      "Geometry",
+      "Trigonometry",
+      "Permutations & Combinations",
+      "Calculus"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Binomial theorem is applicable to:",
+    "options": [
+      "Only integers",
+      "Rational numbers",
+      "Any real exponent",
+      "Only natural numbers"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A relation is a function if:",
+    "options": [
+      "Every element has many images",
+      "No element has an image",
+      "Every element has a unique image",
+      "Some elements have two images"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The solution to |x| = a (a > 0) is:",
+    "options": [
+      "x = a",
+      "x = \u2212a",
+      "x = \u00b1a",
+      "No solution"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The median represents:",
+    "options": [
+      "Most frequent value",
+      "Middle value",
+      "Average value",
+      "Largest value"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The measure of central tendency most affected by extreme values is:",
+    "options": [
+      "Median",
+      "Mode",
+      "Mean",
+      "All equal"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The line y = mx + c intersects the y-axis at:",
+    "options": [
+      "(m,0)",
+      "(c,0)",
+      "(0,c)",
+      "(0,m)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The integral of 1/x is:",
+    "options": [
+      "e^x",
+      "ln|x|",
+      "x\u00b2/2",
+      "1/x"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A triangle with all three sides equal is:",
+    "options": [
+      "Isosceles",
+      "Right angled",
+      "Equilateral",
+      "Scalene"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A sample is unbiased if it:",
+    "options": [
+      "Favors population",
+      "Ignores data",
+      "Represents population fairly",
+      "Is partial"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The range of sin x is:",
+    "options": [
+      "(-\u221e,\u221e)",
+      "[-1,1]",
+      "[0,\u221e)",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The correlation coefficient lies between:",
+    "options": [
+      "1",
+      "0 and 1",
+      "\u22121 and 1",
+      "\u2212\u221e and \u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "In probability, the sum of probabilities of all outcomes is:",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The domain of \u221ax is:",
+    "options": [
+      "All real numbers",
+      "Negative numbers",
+      "x \u2265 0",
+      "None"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The graph of y = x\u00b2 is:",
+    "options": [
+      "Straight line",
+      "Parabola",
+      "Circle",
+      "Ellipse"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The additive inverse of a is:",
+    "options": [
+      "1/a",
+      "a",
+      "\u2212a",
+      "0"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Harmonic mean is always:",
+    "options": [
+      "Equal to arithmetic mean",
+      "Less than or equal to arithmetic mean",
+      "Greater than arithmetic mean",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The midpoint divides a segment in ratio:",
+    "options": [
+      "2:1",
+      "1:2",
+      "1:1",
+      "1:0"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The gradient of a vertical line is:",
+    "options": [
+      "0",
+      "1",
+      "\u22121",
+      "Undefined"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "The product of roots of a quadratic ax\u00b2 + bx + c = 0 is:",
+    "options": [
+      "\u2212b/a",
+      "b/a",
+      "c/a",
+      "\u2212c/a"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The Cartesian product A \u00d7 B represents:",
+    "options": [
+      "Union of A and B",
+      "Intersection of A and B",
+      "Ordered pairs from A and B",
+      "Difference of A and B"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The limit of sin x / x as x \u2192 0 is:",
+    "options": [
+      "0",
+      "\u221e",
+      "1",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If two lines are perpendicular, product of slopes is:",
+    "options": [
+      "1",
+      "\u22121",
+      "0",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "nth term of an arithmetic sequence:",
+    "options": [
+      "ar\u207f\u207b\u00b9",
+      "a + r(n \u2212 1)",
+      "a + (n \u2212 1)d",
+      "a \u2212 (n \u2212 1)d"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The range of sin x is:",
+    "options": [
+      "(\u2212\u221e,\u221e)",
+      "[\u22121,1]",
+      "[0,\u221e)",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The variance of a constant is always:",
+    "options": [
+      "0",
+      "\u221e",
+      "0",
+      "Random"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "A polygon with 8 sides is:",
+    "options": [
+      "Heptagon",
+      "Octagon",
+      "Nonagon",
+      "Decagon"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Roots of quadratic are real & equal when discriminant is:",
+    "options": [
+      "Negative",
+      "Positive",
+      "Zero",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The complement of an event A is:",
+    "options": [
+      "A \u222a B",
+      "A \u2229 B",
+      "A\u2032",
+      "\u2205"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A line touching a circle at exactly one point is:",
+    "options": [
+      "Chord",
+      "Secant",
+      "Tangent",
+      "Radius"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The logarithmic function is inverse of:",
+    "options": [
+      "Exponential function",
+      "Function",
+      "Quadratic function",
+      "Identity"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "The correlation coefficient lies between:",
+    "options": [
+      "1",
+      "0 and 1",
+      "\u22121 and 1",
+      "\u2212\u221e and \u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "A circle is locus of points:",
+    "options": [
+      "Collinear",
+      "Equidistant from a fixed point",
+      "Parallel",
+      "Origin"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "In calculus, dy/dx is called:",
+    "options": [
+      "Integral",
+      "Zero",
+      "Derivative",
+      "Limit"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Standard deviation is always:",
+    "options": [
+      "Negative",
+      "Zero",
+      "Non-negative",
+      "Infinite"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The function y = cos x is:",
+    "options": [
+      "Odd function",
+      "Even function",
+      "Neither",
+      "Both"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A function both one-to-one and onto is:",
+    "options": [
+      "Injective",
+      "Surjective",
+      "Bijective",
+      "Constant"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Quadrilateral with both opposite sides parallel:",
+    "options": [
+      "Trapezium",
+      "Kite",
+      "Parallelogram",
+      "Rhombus"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Most frequent value in statistics:",
+    "options": [
+      "Median",
+      "Mean",
+      "Mode",
+      "Range"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If two sets have no common elements, they are:",
+    "options": [
+      "Equal sets",
+      "Disjoint sets",
+      "Universal sets",
+      "Finite sets"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The symmetry of y = x\u00b2 is about:",
+    "options": [
+      "x-axis",
+      "y-axis",
+      "Line y = x",
+      "Origin"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Angle between tangent & radius at contact point:",
+    "options": [
+      "0\u00b0",
+      "90\u00b0",
+      "180\u00b0",
+      "45\u00b0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Sum of interior angles of pentagon:",
+    "options": [
+      "360\u00b0",
+      "540\u00b0",
+      "720\u00b0",
+      "900\u00b0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The inverse of a square matrix A is:",
+    "options": [
+      "|A|",
+      "Adj A",
+      "A\u207b\u00b9",
+      "Identity"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Determinant of identity matrix:",
+    "options": [
+      "0",
+      "\u22121",
+      "1",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If A \u2286 B and B \u2286 A, then sets are:",
+    "options": [
+      "Disjoint",
+      "Equal",
+      "Empty",
+      "Infinite"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A sequence approaching a fixed value is:",
+    "options": [
+      "Divergent",
+      "Convergent",
+      "Empty",
+      "Finite"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The line y = 0 is:",
+    "options": [
+      "x-axis",
+      "y-axis",
+      "Origin",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "The value of cos(90\u00b0) is:",
+    "options": [
+      "1",
+      "\u22121",
+      "0",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which angle measure gives maximum value of sine?",
+    "options": [
+      "0\u00b0",
+      "30\u00b0",
+      "90\u00b0",
+      "180\u00b0"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which is NOT true about even functions?",
+    "options": [
+      "f(\u2212x) = f(x)",
+      "Symmetric about y-axis",
+      "Symmetric about origin",
+      "Example: cos x"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which is true about odd functions?",
+    "options": [
+      "f(\u2212x) = f(x)",
+      "f(\u2212x) = \u2212f(x)",
+      "Symmetric about y-axis",
+      "Example: cos x"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which function has restricted domain?",
+    "options": [
+      "y = x",
+      "y = x\u00b3",
+      "y = 1/x",
+      "y = ln x"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The slope of a line parallel to x-axis is:",
+    "options": [
+      "0",
+      "\u22121",
+      "1",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "The slope of a line perpendicular to x-axis is:",
+    "options": [
+      "0",
+      "Undefined",
+      "1",
+      "\u22121"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Determinant of identity matrix is:",
+    "options": [
+      "1",
+      "0",
+      "\u22121",
+      "2"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If rows of a determinant are proportional, value is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Infinite"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Dot product a\u00b7b = 0 means vectors are:",
+    "options": [
+      "Parallel",
+      "Perpendicular",
+      "Same direction",
+      "Negative"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which is NOT a vector quantity?",
+    "options": [
+      "Force",
+      "Velocity",
+      "Speed",
+      "Acceleration"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which property of logs: log(ab)=log a+log b?",
+    "options": [
+      "Quotient law",
+      "Product law",
+      "Power law",
+      "Change of base"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which function is periodic?",
+    "options": [
+      "y=x",
+      "y=x\u00b2",
+      "y=sin x",
+      "y=2x+3"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Cross product property:",
+    "options": [
+      "a \u00d7 b = b \u00d7 a",
+      "a \u00d7 a \u2260 0",
+      "a \u00d7 b = \u2212(b \u00d7 a)",
+      "|a \u00d7 b| = 0 always"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Matrix property:",
+    "options": [
+      "AB = BA always",
+      "(AB)C = A(BC)",
+      "(AB)' = A'B'",
+      "All true"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which vector is unit vector?",
+    "options": [
+      "|a| = 0",
+      "|a| = 2",
+      "|a| = 1",
+      "|a| = \u22121"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Measure of randomness in probability:",
+    "options": [
+      "Mean",
+      "Variance",
+      "Entropy",
+      "Time"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which is a continuous random variable?",
+    "options": [
+      "Number of boys",
+      "Height of a student",
+      "Number of heads",
+      "Number of pages"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which is a discrete random variable?",
+    "options": [
+      "Weight",
+      "Number of questions",
+      "Temperature",
+      "Height"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Distribution with equal mean, median, mode:",
+    "options": [
+      "Binomial",
+      "Poisson",
+      "Normal",
+      "None"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which is NOT a measure of central tendency?",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Variance"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Which is NOT a measure of dispersion?",
+    "options": [
+      "Variance",
+      "Standard deviation",
+      "Range",
+      "Median"
+    ],
+    "answer": 3
+  },
+  {
+    "q": "Domain of log x is:",
+    "options": [
+      "R",
+      "[1,\u221e)",
+      "(0,\u221e)",
+      "(\u2212\u221e,\u221e)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Range of sin x:",
+    "options": [
+      "(0,\u221e)",
+      "[\u22121,1]",
+      "[1,\u221e)",
+      "[0,\u221e)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Range of cos x:",
+    "options": [
+      "(0,\u221e)",
+      "[\u22121,1]",
+      "(0,\u221e)",
+      "[0,\u221e)"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Which law: (A \u222a B)' = A' \u2229 B'?",
+    "options": [
+      "Idempotent",
+      "Associative",
+      "De Morgan\u2019s Law",
+      "Absorption"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Which function is strictly increasing?",
+    "options": [
+      "cos x",
+      "\u2212x",
+      "e^x",
+      "\u2212x\u00b2"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Slope at vertex of y = x\u00b2 is:",
+    "options": [
+      "1",
+      "\u22121",
+      "0",
+      "2"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Derivative of e^x is:",
+    "options": [
+      "e",
+      "xe^{x-1}",
+      "e^x",
+      "1"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Integral of x is:",
+    "options": [
+      "x^2/2 + C",
+      "2x + C",
+      "x + C",
+      "1/x + C"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Limit of (1 + 1/n)^n as n\u2192\u221e:",
+    "options": [
+      "0",
+      "1",
+      "e",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If |A| = 0, matrix A is:",
+    "options": [
+      "Invertible",
+      "Singular",
+      "Diagonal",
+      "Identity"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Matrix with only diagonal elements non-zero:",
+    "options": [
+      "Null matrix",
+      "Diagonal matrix",
+      "Scalar matrix",
+      "Identity"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Matrix with all diagonal elements equal:",
+    "options": [
+      "Diagonal matrix",
+      "Scalar matrix",
+      "Identity matrix",
+      "Square matrix"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "sin(0\u00b0) =",
+    "options": [
+      "1",
+      "0",
+      "\u22121",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "cos(0\u00b0) =",
+    "options": [
+      "1",
+      "0",
+      "\u22121",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "tan(45\u00b0) =",
+    "options": [
+      "1",
+      "0",
+      "\u221a3",
+      "\u221e"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "sin(90\u00b0) =",
+    "options": [
+      "1",
+      "0",
+      "\u22121",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "cos(90\u00b0) =",
+    "options": [
+      "1",
+      "0",
+      "\u221e",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "tan(90\u00b0) =",
+    "options": [
+      "0",
+      "1",
+      "Undefined",
+      "\u221e"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "The graph of y = 1/x is:",
+    "options": [
+      "Line",
+      "Circle",
+      "Hyperbola",
+      "Parabola"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If vectors are parallel, cross product is:",
+    "options": [
+      "1",
+      "0",
+      "a \u00d7 b",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If \u03bb is eigenvalue of A, then |A \u2212 \u03bbI| =",
+    "options": [
+      "0",
+      "1",
+      "\u03bb",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Normal distribution is:",
+    "options": [
+      "Skewed",
+      "Bell-shaped",
+      "Uniform",
+      "Random"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Binomial distribution is:",
+    "options": [
+      "Continuous",
+      "Discrete",
+      "Normal",
+      "Uniform"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Poisson distribution mean is:",
+    "options": [
+      "p",
+      "n",
+      "\u03bb",
+      "\u03bc"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mean of normal distribution:",
+    "options": [
+      "0",
+      "1",
+      "\u03bc",
+      "\u03c3"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Standard deviation symbol:",
+    "options": [
+      "\u03bc",
+      "\u03c3",
+      "\u03bb",
+      "p"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If two events cannot occur together:",
+    "options": [
+      "Independent",
+      "Mutually exclusive",
+      "Complementary",
+      "Equal"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "P(A \u2229 B) for independent events:",
+    "options": [
+      "P(A)+P(B)",
+      "P(A)P(B)",
+      "P(A)\u2212P(B)",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The integral of 0 dx is:",
+    "options": [
+      "1",
+      "0",
+      "C",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "d/dx (ln x) =",
+    "options": [
+      "x",
+      "1/x",
+      "ln x",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Area under velocity\u2013time graph gives:",
+    "options": [
+      "Velocity",
+      "Distance",
+      "Time",
+      "Acceleration"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Derivative of x\u00b2 is:",
+    "options": [
+      "x",
+      "2x",
+      "x\u00b2",
+      "0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Derivative of sin x is:",
+    "options": [
+      "cos x",
+      "\u2212cos x",
+      "sin x",
+      "\u2212sin x"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Derivative of cos x is:",
+    "options": [
+      "sin x",
+      "\u2212sin x",
+      "cos x",
+      "\u2212cos x"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Derivative of tan x is:",
+    "options": [
+      "sec\u00b2x",
+      "cosec\u00b2x",
+      "sin x",
+      "cos x"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "d/dx (e^{kx}) =",
+    "options": [
+      "ke^{kx}",
+      "x e^{kx}",
+      "xk",
+      "0"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If f(x)=x\u00b3, f'(x)=",
+    "options": [
+      "3x\u00b2",
+      "x\u00b2",
+      "3x",
+      "x\u00b3"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If f(x)=\u221ax, f'(x)=",
+    "options": [
+      "1/(2\u221ax)",
+      "2\u221ax",
+      "\u221ax",
+      "x"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If f(x)=1/x, f'(x)=",
+    "options": [
+      "1/x\u00b2",
+      "\u22121/x\u00b2",
+      "x",
+      "0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If \u222b k dx = kx + C, k is:",
+    "options": [
+      "Variable",
+      "Constant",
+      "Function",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The graph of y=x\u00b3 is:",
+    "options": [
+      "Even",
+      "Odd",
+      "Periodic",
+      "Constant"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The range of tan x is:",
+    "options": [
+      "[\u22121,1]",
+      "(\u2212\u221e,\u221e)",
+      "[0,\u221e)",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "The domain of tan x excludes:",
+    "options": [
+      "0",
+      "90\u00b0",
+      "n\u03c0/2",
+      "\u03c0"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "cosec x is undefined at:",
+    "options": [
+      "0",
+      "\u03c0/2",
+      "\u03c0",
+      "2\u03c0"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "sec x is undefined at:",
+    "options": [
+      "0",
+      "\u03c0/2",
+      "\u03c0",
+      "2\u03c0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "cot x is undefined at:",
+    "options": [
+      "0",
+      "\u03c0/2",
+      "\u03c0",
+      "2\u03c0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A function is one-one if:",
+    "options": [
+      "Two inputs give same output",
+      "Every input has unique output",
+      "Output repeats",
+      "Domain empty"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "A function is onto if:",
+    "options": [
+      "Every output has a preimage",
+      "Some outputs unused",
+      "Domain empty",
+      "Range empty"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Combination formula is:",
+    "options": [
+      "nPr = n!/(n\u2212r)!",
+      "nCr = n!/(r!(n\u2212r)!)",
+      "nCr = r!/(n\u2212r)!",
+      "nPr = r!/(n\u2212r)!"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Permutation formula is:",
+    "options": [
+      "nPr = n!/(n\u2212r)!",
+      "nCr = n!/(r!(n\u2212r)!)",
+      "nCr = r!",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Expected value of a constant k:",
+    "options": [
+      "0",
+      "1",
+      "k",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Var(cX) =",
+    "options": [
+      "c Var(X)",
+      "c\u00b2 Var(X)",
+      "c",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If two variables increase together:",
+    "options": [
+      "r < 0",
+      "r = 0",
+      "r > 0",
+      "r = \u22121"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If r = \u22121, correlation is:",
+    "options": [
+      "Perfect positive",
+      "Zero",
+      "Perfect negative",
+      "Random"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If r = 0, variables are:",
+    "options": [
+      "Perfectly dependent",
+      "Uncorrelated",
+      "Perfect positive",
+      "Random"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Mean deviation is always:",
+    "options": [
+      "Zero",
+      "Positive",
+      "Negative",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Range formula:",
+    "options": [
+      "L \u2212 S",
+      "S \u2212 L",
+      "L \u00d7 S",
+      "L/S"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If A \u2286 B, then A \u2229 B =",
+    "options": [
+      "A",
+      "B",
+      "\u2205",
+      "Universal"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If A and B disjoint, A \u2229 B =",
+    "options": [
+      "A",
+      "B",
+      "\u2205",
+      "Universal"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Union of set with \u2205 is:",
+    "options": [
+      "\u2205",
+      "A",
+      "Universal",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Intersection of set with \u2205 is:",
+    "options": [
+      "A",
+      "\u2205",
+      "Universal",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Complement of universal set is:",
+    "options": [
+      "A",
+      "Universal",
+      "\u2205",
+      "A'"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Complement of \u2205 is:",
+    "options": [
+      "\u2205",
+      "Universal",
+      "A",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "tan x = sin x /:",
+    "options": [
+      "cos x",
+      "1",
+      "sec x",
+      "cosec x"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "cot x = cos x /:",
+    "options": [
+      "sin x",
+      "tan x",
+      "1",
+      "cosec x"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "sec x \u00d7 cos x =",
+    "options": [
+      "1",
+      "0",
+      "sin x",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "cosec x \u00d7 sin x =",
+    "options": [
+      "1",
+      "0",
+      "tan x",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If \u03b8 is acute, sin \u03b8 is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Undefined"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "cos\u00b2\u03b8 + sin\u00b2\u03b8 =",
+    "options": [
+      "0",
+      "1",
+      "sin \u03b8",
+      "2"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "tan\u00b2\u03b8 + 1 =",
+    "options": [
+      "sec\u00b2\u03b8",
+      "cosec\u00b2\u03b8",
+      "sin\u00b2\u03b8",
+      "cot\u00b2\u03b8"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "cot\u00b2\u03b8 + 1 =",
+    "options": [
+      "sec\u00b2\u03b8",
+      "cosec\u00b2\u03b8",
+      "tan\u00b2\u03b8",
+      "sin\u00b2\u03b8"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If sin \u03b8 = 1, \u03b8 =",
+    "options": [
+      "0\u00b0",
+      "90\u00b0",
+      "180\u00b0",
+      "270\u00b0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If cos \u03b8 = \u22121, \u03b8 =",
+    "options": [
+      "0\u00b0",
+      "90\u00b0",
+      "180\u00b0",
+      "270\u00b0"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If tan \u03b8 = 0, \u03b8 =",
+    "options": [
+      "0\u00b0",
+      "45\u00b0",
+      "60\u00b0",
+      "90\u00b0"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "If a line has slope m, angle of inclination is:",
+    "options": [
+      "sin\u207b\u00b9 m",
+      "cos\u207b\u00b9 m",
+      "tan\u207b\u00b9 m",
+      "m\u00b2"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Distance formula is:",
+    "options": [
+      "x\u2082 \u2212 x\u2081",
+      "\u221a[(x\u2082\u2212x\u2081)\u00b2+(y\u2082\u2212y\u2081)\u00b2]",
+      "(x\u2081+x\u2082)/2",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Midpoint formula is:",
+    "options": [
+      "(x\u2082\u2212x\u2081)/2",
+      "(x\u2081+x\u2082)/2 , (y\u2081+y\u2082)/2",
+      "x\u2081x\u2082",
+      "xy/2"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Slope formula is:",
+    "options": [
+      "y\u2082\u2212y\u2081",
+      "x\u2082\u2212x\u2081",
+      "(y\u2082\u2212y\u2081)/(x\u2082\u2212x\u2081)",
+      "(x\u2082\u2212x\u2081)/(y\u2082\u2212y\u2081)"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Equation of line with slope m, passing through (x\u2081, y\u2081):",
+    "options": [
+      "y\u2212y\u2081 = m(x\u2212x\u2081)",
+      "x+y=m",
+      "y=mx",
+      "x=m"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Area of triangle using coordinates:",
+    "options": [
+      "1/2 (x\u2081+x\u2082+x\u2083)",
+      "1/2 |x\u2081(y\u2082\u2212y\u2083)+x\u2082(y\u2083\u2212y\u2081)+x\u2083(y\u2081\u2212y\u2082)|",
+      "xy/2",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If two lines have slopes m\u2081 and m\u2082, they are parallel if:",
+    "options": [
+      "m\u2081m\u2082 = \u22121",
+      "m\u2081 = m\u2082",
+      "m\u2081 \u2260 m\u2082",
+      "m\u2081m\u2082 = 1"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "They are perpendicular if:",
+    "options": [
+      "m\u2081 = m\u2082",
+      "m\u2081m\u2082 = \u22121",
+      "m\u2081m\u2082 = 1",
+      "m\u2081=0"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "General form of line:",
+    "options": [
+      "y = mx+c",
+      "Ax+By+C=0",
+      "x=a",
+      "y=b"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Quadratic equation general form:",
+    "options": [
+      "ax\u00b2+bx+c=0",
+      "ax+b=0",
+      "ax\u00b3=0",
+      "x\u00b2=0"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Discriminant of quadratic:",
+    "options": [
+      "b\u00b2\u22124ac",
+      "a\u00b2\u22124bc",
+      "c\u00b2\u22124ab",
+      "None"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Sum of roots:",
+    "options": [
+      "c/a",
+      "\u2212b/a",
+      "b/a",
+      "\u2212c/a"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Product of roots:",
+    "options": [
+      "\u2212b/a",
+      "c/a",
+      "a/c",
+      "b\u00b2/a"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If discriminant < 0, roots are:",
+    "options": [
+      "Real",
+      "Equal",
+      "Imaginary",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "If discriminant = 0, roots are:",
+    "options": [
+      "Real unequal",
+      "Equal",
+      "Imaginary",
+      "Undefined"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "If discriminant > 0, roots are:",
+    "options": [
+      "Equal",
+      "Imaginary",
+      "Real and unequal",
+      "Undefined"
+    ],
+    "answer": 2
+  },
+  {
+    "q": "Mean of grouped data:",
+    "options": [
+      "\u03a3f/\u03a3fx",
+      "\u03a3fx/\u03a3f",
+      "(\u03a3f+\u03a3x)/2",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Mode formula (grouped):",
+    "options": [
+      "l + h",
+      "l + (f1\u2212f0)/(2f1\u2212f0\u2212f2) \u00d7 h",
+      "(f1+f2)/h",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "Median divides data into:",
+    "options": [
+      "2 equal parts",
+      "3 parts",
+      "4 parts",
+      "10 parts"
+    ],
+    "answer": 0
+  },
+  {
+    "q": "Range is:",
+    "options": [
+      "L + S",
+      "L \u2212 S",
+      "LS",
+      "L/S"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "\u03c3\u00b2 denotes:",
+    "options": [
+      "Mean",
+      "Variance",
+      "Mode",
+      "Skewness"
+    ],
+    "answer": 1
+  },
+  {
+    "q": "\u03c3 denotes:",
+    "options": [
+      "Standard deviation",
+      "Mean",
+      "Range",
+      "Median"
+    ],
+    "answer": 0
+  }
+]
